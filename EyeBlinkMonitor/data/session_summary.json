@@ -1,0 +1,38 @@
+[
+  {
+    "session_date": "2026-05-11 14:50",
+    "duration": "00:00:26",
+    "total_blinks": 21,
+    "avg_blink_rate": 12.3,
+    "min_blink_rate": 1,
+    "total_alerts": 7,
+    "eye_health_score": 80
+  },
+  {
+    "session_date": "2026-05-11 14:51",
+    "duration": "00:00:21",
+    "total_blinks": 8,
+    "avg_blink_rate": 3.8,
+    "min_blink_rate": 2,
+    "total_alerts": 15,
+    "eye_health_score": 10
+  },
+  {
+    "session_date": "2026-05-11 14:59",
+    "duration": "00:00:50",
+    "total_blinks": 19,
+    "avg_blink_rate": 10.4,
+    "min_blink_rate": 2,
+    "total_alerts": 21,
+    "eye_health_score": 55
+  },
+  {
+    "session_date": "2026-05-12 11:42",
+    "duration": "00:00:21",
+    "total_blinks": 26,
+    "avg_blink_rate": 14.4,
+    "min_blink_rate": 2,
+    "total_alerts": 6,
+    "eye_health_score": 80
+  }
+]

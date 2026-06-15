@@ -1,0 +1,10 @@
+opencv-python==4.8.1.78
+mediapipe==0.10.9
+numpy==1.26.4
+matplotlib==3.8.2
+pygame==2.5.2
+Pillow==10.1.0
+PyQt6==6.7.0
+pyqtgraph==0.13.3
+psutil==5.9.8
+reportlab==4.2.0

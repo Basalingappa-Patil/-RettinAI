@@ -1,0 +1,9 @@
+{
+  "ear_threshold": 0.22,
+  "consec_frames": 3,
+  "alert_cooldown": 30,
+  "low_blink_thresh": 12,
+  "camera_index": 0,
+  "sound_enabled": true,
+  "popup_enabled": true
+}

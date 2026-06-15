@@ -1,0 +1,65 @@
+# ─── Secrets / environment (NEVER commit) ───────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+# keep the templates
+!**/.env.example
+
+# ─── Node ────────────────────────────────────────────────────────────
+node_modules/
+**/node_modules/
+dist/
+build/
+**/dist/
+**/build/
+*.local
+.cache/
+
+# ─── Logs ────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Python (ML service / Django backend) ────────────────────────────
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+*.sqlite3
+
+# ─── ML model weights (too large for git; deploy separately) ─────────
+*.keras
+*.h5
+*.pth
+*.onnx
+*.tflite
+
+# ─── Uploads / generated ─────────────────────────────────────────────
+backend-node/uploads/
+**/uploads/
+
+# ─── Editor / OS ─────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
